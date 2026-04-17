@@ -1,4 +1,5 @@
 Flask
-pandas
+gunicorn
 scikit-learn
-nltk
+pandas
+numpy
