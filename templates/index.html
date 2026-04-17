@@ -1,0 +1,91 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Intelligent Spam Detector</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+    <div class="main-wrapper">
+
+        <header>
+            <h1>🛡️ Intelligent Spam Email Detector</h1>
+            <p>Machine Learning Classification powered by TF-IDF &amp; Naive Bayes</p>
+        </header>
+
+        <div class="dashboard-grid">
+
+            <!-- Left: Scanner -->
+            <section class="glass-panel">
+                <div class="panel-header">
+                    <h2>Live Scanner</h2>
+                </div>
+
+                <div class="shortcuts">
+                    <span class="shortcut-label">Samples:</span>
+                    <button class="badge" onclick="loadSample('win')">Fake Prize</button>
+                    <button class="badge" onclick="loadSample('meeting')">Team Meeting</button>
+                    <button class="badge" onclick="loadSample('urgent')">Urgent Action</button>
+                </div>
+
+                <textarea id="emailInput" placeholder="Paste email content here to classify it..." rows="8"></textarea>
+
+                <div class="action-buttons">
+                    <button class="btn-primary" id="detectBtn" onclick="detectSpam()">Scan Email</button>
+                    <button class="btn-secondary" onclick="clearForm()">Clear</button>
+                </div>
+
+                <div id="resultCard" class="result-card hidden">
+                    <div class="flex-heading">
+                        <h3 id="resultVerdict">Verdict</h3>
+                        <div class="confidence-badge" id="confidenceValue"></div>
+                    </div>
+                    <div class="confidence-track">
+                        <div class="confidence-fill" id="confidenceFill"></div>
+                    </div>
+                    <p id="resultDetails" class="result-details"></p>
+                </div>
+            </section>
+
+            <!-- Right: Telemetry -->
+            <section class="glass-panel">
+                <div class="panel-header">
+                    <h2>Real-Time Telemetry</h2>
+                    <span class="live-pulse"></span>
+                </div>
+
+                <div class="metrics-grid">
+                    <div class="metric-box">
+                        <small>Active Core</small>
+                        <strong id="m-model">—</strong>
+                    </div>
+                    <div class="metric-box">
+                        <small>Dataset Size</small>
+                        <strong id="m-dataset">—</strong>
+                    </div>
+                    <div class="metric-box">
+                        <small>Threats Blocked</small>
+                        <strong id="m-spam">0</strong>
+                    </div>
+                    <div class="metric-box">
+                        <small>Safe Messages</small>
+                        <strong id="m-ham">0</strong>
+                    </div>
+                </div>
+
+                <div class="logs-container">
+                    <h3>Recent Classifications</h3>
+                    <div id="logsFeed" class="logs-feed">
+                        <div class="log-placeholder">No classifications yet.</div>
+                    </div>
+                </div>
+            </section>
+
+        </div>
+    </div>
+
+    <script src="/static/js/script.js"></script>
+</body>
+</html>

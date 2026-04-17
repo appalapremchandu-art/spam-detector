@@ -1,0 +1,31 @@
+timestamp,text,prediction,confidence
+2026-04-17T01:27:25.200585,WIN FREE IPHONE,spam,92.24729071618073
+2026-04-17T10:41:33.034264,"URGENT: You have been selected to win a FREE $1,000 Amazon Gift Card! Click here immediately to clai",spam,99.99664685490184
+2026-04-17T10:41:55.544627,"Hi team, just a quick reminder that our weekly sync is scheduled for tomorrow at 10 AM. Please revie",ham,99.99999221375914
+2026-04-17T10:44:36.695726,Action Required: Your password expires in 24 hours. Verify your account by providing your backup cre,spam,99.96067700382706
+2026-04-17T10:46:13.124185,"Subject: Meeting Reminder for Tomorrow
+
+Hi Team,
+
+Just a reminder that we have our project meeting t",ham,99.99999919087834
+2026-04-17T10:47:46.224485,"Subject: Meeting Reminder for Tomorrow
+
+Hi Team,
+
+Just a reminder that we have our project meeting t",ham,99.99999919087834
+2026-04-17T10:52:32.786486,"URGENT: You have been selected to win a FREE $1,000 Amazon Gift Card! Click here immediately to clai",spam,99.99664685490184
+2026-04-17T10:52:34.931902,"URGENT: You have been selected to win a FREE $1,000 Amazon Gift Card! Click here immediately to clai",spam,99.99664685490184
+2026-04-17T10:52:51.395303,"URGENT: You have been selected to win a FREE $1,000 Amazon Gift Card! Click here immediately to clai",spam,99.99664685490184
+2026-04-17T10:53:53.763342,"URGENT: You have been selected to win a FREE $1,000 Amazon Gift Card! Click here immediately to clai",spam,99.99664685490184
+2026-04-17T11:14:48.248724,"Hi team, just a quick reminder that our weekly sync is scheduled for tomorrow at 10 AM. Please revie",ham,99.99999221375914
+2026-04-17T11:27:57.721592,"URGENT: You have been selected to win a FREE $1,000 Amazon Gift Card! Click here immediately to clai",spam,99.99664685490184
+2026-04-17T11:31:25.033772,"Subject: Project Update
+
+Hi Team,
+
+Please find the latest project update attached. Let me know if yo",ham,99.99999170364102
+2026-04-17T11:46:52.464676,"Congratulations! You have won a $1,000,000 lottery. To claim your prize immediately, click the link ",spam,99.9999958896848
+2026-04-17T12:56:31.194416,"URGENT: You have been selected to win a FREE $1,000 Amazon Gift Card! Click here immediately to clai",spam,99.99664685490184
+2026-04-17T12:57:40.912128,"Hi team, just a quick reminder that our weekly sync is scheduled for tomorrow at 10 AM. Please revie",ham,99.99999221375914
+2026-04-17T12:57:46.854904,Action Required: Your password expires in 24 hours. Verify your account by providing your backup cre,spam,99.96067700382706
+2026-04-17T13:01:25.136590,"URGENT: You have been selected to win a FREE $1,000 Amazon Gift Card! Click here immediately to clai",spam,99.99664685490184
